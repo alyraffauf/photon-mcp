@@ -1,0 +1,17 @@
+.direnv/
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.hypothesis/
+.ruff_cache/
+.ty/
+.coverage*
+htmlcov/
+dist/
+/result
+/result-*
+.env
+.env.*
+photon.json
+*.sqlite*
