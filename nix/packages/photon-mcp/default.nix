@@ -26,7 +26,7 @@
     packages = {
       photon-mcp = mkApplication {
         venv = pythonSet.mkVirtualEnv "photon-mcp-env" workspace.deps.default;
-        package = pythonSet.photon-mcp;
+        package = lib.addMetaAttrs {license = lib.licenses.mit;} pythonSet.photon-mcp;
       };
       default = config.packages.photon-mcp;
     };

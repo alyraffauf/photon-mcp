@@ -3,6 +3,8 @@ name = "photon-mcp"
 version = "0.1.0"
 description = "A FastMCP server for Photon Advanced iMessage and MCP Events"
 readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
 requires-python = ">=3.15"
 dependencies = [
     "anyio>=4,<5",

@@ -2,6 +2,8 @@
 
 # photon-mcp
 
+[![CI](https://github.com/alyraffauf/photon-mcp/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/alyraffauf/photon-mcp/actions/workflows/ci.yml)
+
 Send and receive iMessages through [Photon Advanced iMessage](https://github.com/photon-hq/advanced-imessage-ts).
 This Python 3.15 [FastMCP](https://gofastmcp.com/servers/events) server speaks
 stdio and the [MCP Events extension](https://github.com/modelcontextprotocol/ext-events/blob/main/specification/beta/events/events.mdx).
@@ -241,3 +243,8 @@ codec in both the test runner and the MCP subprocess.
 
 See [account tools and event types](docs/account.md) and
 [the pinned Photon schema](docs/protocol.md).
+
+## License
+
+Photon MCP is available under the [MIT License](LICENSE). The bundled
+protocol descriptors retain their [upstream notices](docs/protocol.md).
